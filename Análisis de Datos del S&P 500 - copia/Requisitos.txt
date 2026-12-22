@@ -1,5 +1,4 @@
 ## Fuentes
-
 * [Documentación de pandas](https://pandas.pydata.org/docs/)
 * [Documentación de Matplotlib](https://matplotlib.org/stable/)
 * [Documentación de Power BI](https://learn.microsoft.com/es-es/power-bi/)
