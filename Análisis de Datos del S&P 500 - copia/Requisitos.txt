@@ -3,5 +3,5 @@
 * [Documentación de pandas](https://pandas.pydata.org/docs/)
 * [Documentación de Matplotlib](https://matplotlib.org/stable/)
 * [Documentación de Power BI](https://learn.microsoft.com/es-es/power-bi/)
-* [Dataset original](%5Benlace%5D)
+* [Dataset original](https://mavenanalytics.io/data-playground/s-p-500-stock-prices)
 * Captura del dashboard: elaboración propia.
