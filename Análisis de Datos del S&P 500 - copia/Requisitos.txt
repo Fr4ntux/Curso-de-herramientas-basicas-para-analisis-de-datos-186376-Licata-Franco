@@ -1,0 +1,7 @@
+## Fuentes
+
+* [Documentación de pandas](https://pandas.pydata.org/docs/)
+* [Documentación de Matplotlib](https://matplotlib.org/stable/)
+* [Documentación de Power BI](https://learn.microsoft.com/es-es/power-bi/)
+* [Dataset original](%5Benlace%5D)
+* Captura del dashboard: elaboración propia.
